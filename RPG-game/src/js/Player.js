@@ -1,4 +1,5 @@
-import { Arm, Knife } from './weapons.js';
+import Arm from './Arm.js';
+import Knife from './Knife.js';
 
 export default class Player {
     constructor (position, name) {
